@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TP04_API", "TP04\TP04_API.csproj", "{270A1A6B-66F9-4280-AF7D-E6F17416DFD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilmeValidatorLib", "FilmeValidatorLib\FilmeValidatorLib.csproj", "{7ECE1BF5-109C-4346-A27D-D8608D887B11}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{270A1A6B-66F9-4280-AF7D-E6F17416DFD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{270A1A6B-66F9-4280-AF7D-E6F17416DFD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{270A1A6B-66F9-4280-AF7D-E6F17416DFD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{270A1A6B-66F9-4280-AF7D-E6F17416DFD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7ECE1BF5-109C-4346-A27D-D8608D887B11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7ECE1BF5-109C-4346-A27D-D8608D887B11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7ECE1BF5-109C-4346-A27D-D8608D887B11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7ECE1BF5-109C-4346-A27D-D8608D887B11}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEBCB032-C1E0-4106-8915-8C85E1D8A09D}
+	EndGlobalSection
+EndGlobal

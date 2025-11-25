@@ -1,0 +1,9 @@
+﻿@model Filme
+@{
+    ViewData["Title"] = "DeleteFilme";
+    Layout = "~/Views/Shared/_filmeLayout.cshtml";
+}
+<form asp-action="DeleteFilme" method="post">
+    <input type="hidden" value="@Model.FilmeId" name="FilmeId" />
+    <input type="image" src="/icon/close.png" style="width:24px; height:24px;" />
+</form>

@@ -1,0 +1,12 @@
+C:\Users\Pichau\Desktop\swe2\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\swe2\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\swe2\FilmeValidatorLib\bin\Debug\FilmeValidatorLib.dll
+C:\Users\Pichau\Desktop\swe2\FilmeValidatorLib\bin\Debug\FilmeValidatorLib.pdb
+C:\Users\Pichau\Desktop\swe2\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.dll
+C:\Users\Pichau\Desktop\swe2\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.pdb
+C:\Users\Pichau\Desktop\tp_04 antigo\FilmeValidatorLib\bin\Debug\FilmeValidatorLib.dll
+C:\Users\Pichau\Desktop\tp_04 antigo\FilmeValidatorLib\bin\Debug\FilmeValidatorLib.pdb
+C:\Users\Pichau\Desktop\tp_04 antigo\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\tp_04 antigo\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\tp_04 antigo\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.dll
+C:\Users\Pichau\Desktop\tp_04 antigo\FilmeValidatorLib\obj\Debug\FilmeValidatorLib.pdb

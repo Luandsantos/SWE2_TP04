@@ -1,0 +1,40 @@
+﻿@model IEnumerable<Filme>
+@{
+    ViewData["Title"] = "Todos os Filmes";
+    Layout = "~/Views/Shared/_filmeLayout.cshtml";
+}
+<a asp-action="AddFilme" class="btn btn-sm btn-primary">Incluir Filme</a>
+<a asp-action="GetFilme" class="btn btn-sm btn-secondary">Obter Filme</a>
+
+<table class="table table-sm table-striped table-bordered m-2">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Lancamento</th>
+            <th>Sinopse</th>
+            <th>Atualiza</th>
+            <th>Deleta</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var f in Model)
+        {
+            <tr>
+                <td>@f.FilmeId</td>
+                <td>@f.Nome</td>
+                <td>@f.Lancamento</td>
+                <td>@f.Sinopse</td>
+                <td>
+                    <a asp-action="UpdateFilme" asp-route-id="@f.FilmeId"><img src="/icon/edit.png" style="width:24px; height:24px;" /></a>
+                </td>
+                <td>
+                    <form asp-action="DeleteFilme" method="post">
+                        <input type="hidden" value="@f.FilmeId" name="FilmeId" />
+                        <input type="image" src="/icon/delete.png" style="width:24px; height:24px;"/>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
